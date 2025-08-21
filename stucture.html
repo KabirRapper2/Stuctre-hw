@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HTML Structures Demo</title>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>HTML Structures Demo</h1>
+        <p>Short guide showing semantic elements and common structural patterns.</p>
+    </header>
+
+    <nav aria-label="Primary">
+        <ul>
+            <li><a href="#intro">Intro</a></li>
+            <li><a href="#articles">Articles</a></li>
+            <li><a href="#samples">Samples</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="layout">
+        <main id="main-content" tabindex="-1">
+            <section id="intro" aria-labelledby="intro-title">
+                <h2 id="intro-title">What "structure" means in HTML</h2>
+                <p>Use semantic elements — header, nav, main, section, article, aside, footer — to describe the purpose
+                    of content. Assistive tech and search engines rely on these landmarks.</p>
+            </section>
+
+            <section id="articles" aria-labelledby="articles-title">
+                <h2 id="articles-title">Example articles</h2>
+
+                <article aria-labelledby="a1-title">
+                    <h3 id="a1-title">Semantic Elements</h3>
+                    <p>Elements like <code>&lt;article&gt;</code> and <code>&lt;section&gt;</code> group related
+                        content. Use headings to create a meaningful outline.</p>
+                    <figure>
+                        <img src="https://via.placeholder.com/800x150" alt="Simple page layout diagram"
+                            style="width:100%;height:auto;border-radius:4px">
+                        <figcaption>Figure: Header, nav, main, aside, footer.</figcaption>
+                    </figure>
+                </article>
+
+                <article aria-labelledby="a2-title">
+                    <h3 id="a2-title">Accessible Landmarks</h3>
+                    <p>Keep a single <code>&lt;main&gt;</code> element per page. Proper headings and ARIA labels help
+                        users quickly navigate content.</p>
+
+                    <details>
+                        <summary>Why headings matter</summary>
+                        <p>Screen reader users often navigate by headings; logical heading order improves usability.</p>
+                    </details>
+                </article>
+            </section>
+
+            <section id="samples" aria-labelledby="samples-title">
+                <h2 id="samples-title">Small samples</h2>
+
+                <h4>Form (search)</h4>
+                <form action="#" method="get" role="search" aria-label="Search the demo">
+                    <label>
+                        Search:
+                        <input type="search" name="q" placeholder="Search articles">
+                    </label>
+                    <button type="submit">Go</button>
+                </form>
+
+                <h4>Data table</h4>
+                <table>
+                    <caption>Sample stats</caption>
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Articles</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td>Sections</td>
+                            <td>3</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </section>
+        </main>
+
+        <aside aria-labelledby="related-title">
+            <h3 id="related-title">Related / Sidebar</h3>
+            <p>Use <code>&lt;aside&gt;</code> for tangential content: related links, author bio, or calls to action.</p>
+
+            <section aria-labelledby="links-title">
+                <h4 id="links-title">Quick links</h4>
+                <ul>
+                    <li><a href="#intro">Intro</a></li>
+
+                    <li><a href="#articles">Articles</a></li>
+                    <li><a href="#samples">Samples</a></li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="author-title">
+                <h4 id="author-title">About the author</h4>
+                <p>Short bio or contact method belongs in an aside.</p>
+            </section>
+        </aside>
+    </div>
+
+    <footer role="contentinfo">
+        <p>&copy; 2025 — HTML Structures Demo. This page illustrates semantic layout and small UI patterns.</p>
+    </footer>
+
+</body>
+
+</html>
